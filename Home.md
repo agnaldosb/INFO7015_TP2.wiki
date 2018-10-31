@@ -69,9 +69,10 @@ Outro teste realizado é em relação ao tamanho da janela, que fica restrito ao
 Tabela 4: Parâmetros de configuração do mecanismo utilizado 
 ![Tabela 4](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Tabela4.png)
 
-O tamanho inicial da janela foi afixado em 2, tendo sido limitado ao intervalo [2, 70]. Após diversas repetições, foi constatado que o limite superior, 70, levou a um resultado melhor de potência, conforme pode ser observado através da Figura 6.
+O tamanho inicial da janela foi afixado em 2, tendo sido limitado ao intervalo [2, 70]. Após diversas repetições, foi constatado que o limite superior, 70, levou a um resultado melhor de potência, ???, conforme pode ser observado através da Figura 6.
 
-INSERIR FIGURA 6 AQUI!
+![Figura 6](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Figura6.png)
+Figura 6: Potência vs Tamanho máximo da janela
 
 A relação entre est_DATAtt e est_DATAtt_min também foi avaliada, sendo constatado que uma relação limite de 1,5 entre ambas oferece o melhor resultado para impor uma redução no tamanho da janela. Nesse caso, quando essa relação supera 1,5, a janela é reduzida de 0,3. Caso contrário, é aumentada de 0,5. Esses valores de aumento e redução também foram explorados, a fim de se obter valores ótimos, conforme ilustram as Figuras 7 e 8.
 
