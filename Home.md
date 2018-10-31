@@ -8,7 +8,7 @@ A seguir, são apresentadas as instruções para reprodução dos resultados, be
 
 O repositório está divido em 3 partes distintas, uma para cada exercício proposto. Dentro do diretório "datagrump" da pasta Ex1 encontra-se todos os arquivos do experimento, especialmente o arquivo _controller.cc_, que foi o único arquivo modificado durante os testes. Nesse caso, o arquivo _controller.cc_ é relativo ao primeiro exercício. Nas pastas Ex2 e Ex3 estão apenas os arquivos _controller.cc_ correspondentes ao respectivo exercício, sendo necessário apenas substituir aquele já instalado no Ex1 pelo correspondente nessas pastas.
 
-O experimento deverá ser instalado conforme as instruções contidas em [CS 244 Congestion-Control Contest](https://web.stanford.edu/class/cs344g/contest.html), sendo que o experimento sourdough deve ser baixado de [Ex1]().
+O experimento deverá ser instalado conforme as instruções contidas em [CS 244 Congestion-Control Contest](https://web.stanford.edu/class/cs344g/contest.html), sendo que o código exemplo deve ser baixado de [Ex1]().
 
 ## Respostas dos exercícios
 
