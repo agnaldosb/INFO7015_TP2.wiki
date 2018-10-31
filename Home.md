@@ -23,8 +23,10 @@ Os valores constantes da tabela foram plotados em no Figura 1 da taxa de transfe
 ![Figura 1](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Figura1.png)
 Figura 1: Taxa de Transferência vs Atraso de sinal com percentil de 95% para janelas de tamanho variado
 
+
 ![Figura 2](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Figura2.png)
 Figura 2: Potência x Tamanho da janela
+
 
 Foram feitas 10 execuções com um mesmo tamanho de janela, quando foi utilizado o valor 10 datagramas, que foi a janela que apresentou o melhor score para a potência. Observa-se que os resultados obtidos foram praticamente idênticos, sendo que sempre inferiores ao obtido durante a execução dos testes variando-se o tamanho da janela. Os resultados encontram-se na Tabela 2.
 
