@@ -14,4 +14,4 @@ O repositório está divido em 3 partes distintas, uma para cada exercício prop
 
 **Exercício C [50%]**: Tente diferentes abordagens e trabalhe para maximizar a potência (compare com os resultados dos demais colegas da sala e tente melhorar). Em seu relatório, explique sua abordagem, incluindo as decisões importantes que você teve que tomar e como você as fez. Inclua gráficos ilustrativos com os resultados.
 
-**Exercício E [0%]**: escolha um nome legal para o seu esquema!
+**Exercício D [0%]**: escolha um nome legal para o seu esquema!
