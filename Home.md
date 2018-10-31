@@ -12,7 +12,7 @@ O experimento deverá ser instalado conforme as instruções contidas em [CS 244
 
 ## Respostas dos exercícios
 
-**Exercício de aquecimento A [10%]**: Varie o tamanho da janela fixa editando _controller.cc_ para ver o que acontece. Faça um gráfico 2D de taxa de transferência versus um atraso no sinal com percentil de 95 à medida que você altera esse valor. Qual é o melhor tamanho de janela única que você pode encontrar para maximizar a potência (taxa de transferência/atraso)? Quão repetíveis são as medições feitas com o mesmo tamanho de janela em várias execuções?
+**Exercício de aquecimento A [10%]: Varie o tamanho da janela fixa editando _controller.cc_ para ver o que acontece. Faça um gráfico 2D de taxa de transferência versus um atraso no sinal com percentil de 95 à medida que você altera esse valor. Qual é o melhor tamanho de janela única que você pode encontrar para maximizar a potência (taxa de transferência/atraso)? Quão repetíveis são as medições feitas com o mesmo tamanho de janela em várias execuções?**
 
 O tamanho da janela foi variado de 5 a 100, com incrementos de 5 datagramas. Os resultados são apresentados na Tabela 1. Pode-se observar que o melhor score para a potência (taxa de transferência/atraso) foi obtido para uma janela 10 datagramas, conforme assinalado em negrito na Tabela 1.
 
@@ -60,7 +60,7 @@ Finalmente, foi variado o valor de ALPHA para 2 e mantido o BETA em 0.75. Os res
 ![Figura 5](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Figura5.png)
 Figura 5: Potência vs Tamanho da Janela (ALPHA = 2 e BETA = 0.75)
 
-**Exercício C [50%]**: Tente diferentes abordagens e trabalhe para maximizar a potência (compare com os resultados dos demais colegas da sala e tente melhorar). Em seu relatório, explique sua abordagem, incluindo as decisões importantes que você teve que tomar e como você as fez. Inclua gráficos ilustrativos com os resultados.
+**Exercício C [50%]: Tente diferentes abordagens e trabalhe para maximizar a potência (compare com os resultados dos demais colegas da sala e tente melhorar). Em seu relatório, explique sua abordagem, incluindo as decisões importantes que você teve que tomar e como você as fez. Inclua gráficos ilustrativos com os resultados.**
 
 Nessa atividade, a estratégia adotada para obter uma melhor potência do que aquela obtida nos exercícios anteriores foi usar o tempo que o datagrama leva desde a sua origem (sender) até o destino (receiver), que foi chamado de DATAtt, que é calculado sempre que é recebido um ACK. Em seguida, é calculado o RTT e, com base no RTT mínimo, é possível estimar o DATAtt mínimo, que corresponde à metade do RTT mínimo.
 Esses cálculos são realizados sempre que um ACK é recebido. Em seguida, é estimado o valor do DATAtt do próximo datagrama a ser enviado, que será usado na comparação com o DATAtt mínimo estimado. Eles possuem uma relação entre si, cuja comparação serve para aumentar ou diminuir o tamanho da janela. Pode-se observar que a janela aumenta e diminui de maneira mais lenta, o que vai de encontro com o mecanismo slow start usado no TCP.
@@ -80,7 +80,7 @@ A relação entre est_DATAtt e est_DATAtt_min também foi avaliada, sendo consta
 ![Figura 7](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Figura7.png)
 Figura 7: Potência vs Relação entre est_DATAtt e est_DATAtt_min
 
-Os valores de aumento e redução da janela também foram objeto de avaliação, a fim de se obter valores ótimos. A Figura 8 ilustra a relação da potência com o aumento progressivo no tamanho da janela. Constata-se que o melhor valor de potência (??) foi obtido quando a janela é aumentada progressivamente de 0,5.
+Os valores de aumento e redução do tamanho da janela também foram objeto de avaliação, a fim de se obter os melhores valores possíveis. A Figura 8 ilustra a relação da potência com o aumento progressivo no tamanho da janela. Constata-se que o melhor valor de potência (??) foi obtido quando a janela é aumentada progressivamente de 0,5.
 
 ![Figura 8](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Figura8.png)
 Figura 8: Potência vs Aumento progressivo do tamanho da janela
@@ -89,6 +89,6 @@ No caso da redução do tamanho da janela em função da relação entre os valo
 
 INSERIR FIGURA 9 AQUI!
 
-**Exercício D [0%]**: escolha um nome legal para o seu esquema!
+**Exercício D [0%]: escolha um nome legal para o seu esquema!**
 
 FlyByNight
