@@ -65,17 +65,17 @@ Figura 5: Potência vs Tamanho da Janela (ALPHA = 2 e BETA = 0.75)
 Nessa atividade, a estratégia adotada para obter uma melhor potência do que aquela obtida nos exercícios anteriores foi usar o tempo que o datagrama leva desde a sua origem (sender) até o destino (receiver), que foi chamado de DATAtt, que é calculado sempre que é recebido um ACK. Em seguida, é calculado o RTT e, com base no RTT mínimo, é possível estimar o DATAtt mínimo, que corresponde à metade do RTT mínimo.
 Esses cálculos são realizados sempre que um ACK é recebido. Em seguida, é estimado o valor do DATAtt do próximo datagrama a ser enviado, que será usado na comparação com o DATAtt mínimo estimado. Eles possuem uma relação entre si, cuja comparação serve para aumentar ou diminuir o tamanho da janela. Pode-se observar que a janela aumenta e diminui de maneira mais lenta, o que vai de encontro com o mecanismo slow start usado no TCP.
 
-Outro teste realizado é em relação ao tamanho da janela, que fica restrito ao intervalo [2,70]. Com isso, evita-se um congestionamento muito grande do canal de dados, bem como sua subutilização por conta de janelas muito pequenas. Os parâmetros utilizados no mecanismo e objeto de ajustes encontram-se na Tabela 4.
+Outro teste realizado é em relação ao tamanho da janela, que fica restrito ao intervalo [1,73]. Com isso, evita-se um congestionamento muito grande do canal de dados, bem como sua subutilização por conta de janelas muito pequenas. Os parâmetros utilizados no mecanismo e objeto de ajustes encontram-se na Tabela 4.
 
 Tabela 4: Parâmetros de configuração do mecanismo utilizado 
 ![Tabela 4](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Tabela4.png)
 
-O tamanho inicial da janela foi afixado em 2, tendo sido limitado ao intervalo [1, 73]. Após diversas repetições, foi constatado que o limite superior, 73, levou a um resultado melhor de potência, 37,98, conforme pode ser observado através da Figura 6.
+O tamanho inicial da janela foi afixado em 1, ficando limitado ao intervalo [1, 73]. Após diversas repetições, foi constatado que o limite superior, 73, levou a um resultado melhor de potência, 37,98, conforme pode ser observado através da Figura 6.
 
 ![Figura 6](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Figura6.png)
 Figura 6: Potência vs Tamanho máximo da janela
 
-A relação entre est_DATAtt e est_DATAtt_min também foi avaliada, sendo constatado que uma relação limite de 1,5 entre ambas oferece o melhor resultado para impor uma redução ou aumento no tamanho da janela. Nesse caso, quando essa relação supera 1,5, a janela é reduzida de 0,3. Caso contrário, é aumentada de 0,5. Foram avaliados apenas 3 valores de relação entre as variáveis acima, conforme pode-se observar na Figura 7.
+A relação entre est_DATAtt e est_DATAtt_min também foi avaliada, sendo constatado que uma relação limite de 1,6 entre ambas oferece o melhor resultado para impor uma redução ou aumento no tamanho da janela. Nesse caso, quando essa relação supera 1,6, a janela é reduzida de 0,3. Caso contrário, é aumentada de 0,5. Foram avaliados apenas 3 valores de relação entre as variáveis acima, conforme pode-se observar na Figura 7.
 
 ![Figura 7](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Figura7.png)
 Figura 7: Potência vs Relação entre est_DATAtt e est_DATAtt_min
