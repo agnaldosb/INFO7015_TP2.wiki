@@ -46,5 +46,21 @@ INSERIR FIGURA 5 AQUI!
 
 **Exercício C [50%]**: Tente diferentes abordagens e trabalhe para maximizar a potência (compare com os resultados dos demais colegas da sala e tente melhorar). Em seu relatório, explique sua abordagem, incluindo as decisões importantes que você teve que tomar e como você as fez. Inclua gráficos ilustrativos com os resultados.
 
+Nessa atividade, a estratégia adotada para obter uma melhor potência do que aquela obtida nos exercícios anteriores foi usar o tempo que o datagrama leva desde a sua origem (sender) até o destino (receiver), que foi chamado de DATAtt, que é calculado sempre que é recebido um ACK. Em seguida, é calculado o RTT e, com base no RTT mínimo, é possível estimar o DATAtt mínimo, que corresponde à metade do RTT mínimo.
+Esses cálculos são realizados sempre que um ACK é recebido. Em seguida, é estimado o valor do DATAtt do próximo datagrama a ser enviado, que será usado na comparação com o DATAtt mínimo estimado. Eles possuem uma relação entre si, cuja comparação serve para aumentar ou diminuir o tamanho da janela. Pode-se observar que a janela aumenta e diminui de maneira mais lenta, o que vai de encontro com o mecanismo slow start usado no TCP.
+
+Outro teste realizado é em relação ao tamanho da janela, que fica restrito ao intervalo [2,??]. Com isso, evita-se um congestionamento muito grande do canal de dados, bem como sua subutilização por conta de janelas muito pequenas. Os parâmetros utilizados no mecanismo e objeto de ajustes encontram-se na Tabela 4.
+
+INSERIR TABELA 4 AQUI!
+
+O tamanho inicial da janela foi afixado em 2, tendo sido limitado ao intervalo [2, 70]. Após diversas repetições, foi constatado que o limite superior, 70, levou a um resultado melhor de potencia, conforme pode ser observado através da figura 5.
+
+INSERIR FIGURA 6 AQUI!
+
+A relação entre est_DATAtt e est_DATAtt_min também foi avaliada, sendo constatado que uma relação limite de 1,5 entre ambas oferece o melhor resultado para impor uma redução no tamanho da janela. Nesse caso, quando essa relação supera 1,5, a janela é reduzida de 0,3. Caso contrário, é aumentada de 0,5. Esses valores de aumento e redução também foram explorados, a fim de se obter valores ótimos, conforme ilustram os gráficos Z e Y.
+
+INSERIR FIGURA 7 E 8 AQUI!
 
 **Exercício D [0%]**: escolha um nome legal para o seu esquema!
+
+FlyByNight
