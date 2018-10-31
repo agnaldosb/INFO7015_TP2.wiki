@@ -18,7 +18,7 @@ O tamanho da janela foi variado de 5 a 100, com incrementos de 5 datagramas. Os 
 Tabela 1: Taxa de transferência e Atraso vs Tamanho da janela
 ![Tabela 1](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Tabela1.png)
 
-Os valores constantes da tabela foram plotados em no Figura 1 da taxa de transferência versus um atraso no sinal com percentil de 95%.
+Os valores constantes da tabela foram plotados em um gráfico, que se encontra na Figura 1, relacionando a taxa de transferência com o atraso no sinal com percentil de 95%.
 
 ![Figura 1](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Figura1.png)
 Figura 1: Taxa de Transferência vs Atraso de sinal com percentil de 95% para janelas de tamanho variado
