@@ -15,8 +15,6 @@ O repositório está divido em 3 partes distintas, uma para cada exercício prop
 
 O tamanho da janela foi variado de 5 a 100, com incrementos de 5 datagramas. Os resultados são apresentados na Tabela 1. Pode-se observar que o melhor score para a potência (taxa de transferência/atraso) foi obtido para uma janela 10 datagramas, conforme assinalado em negrito na Tabela 1.
 
-| :------------: |
-|Centralizado|
 Tabela 1: Taxa de transferência e Atraso vs Tamanho da janela
 ![Tabela 1](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Tabela1.png)
 
@@ -28,12 +26,14 @@ INSERIR FIGURA 2 AQUI!
 
 Foram feitas 10 execuções com um mesmo tamanho de janela, quando foi utilizado o valor 10 datagramas, que foi a janela que apresentou o melhor score para a potência. Observa-se que os resultados obtidos foram praticamente idênticos, sendo que sempre inferiores ao obtido durante a execução dos testes variando-se o tamanho da janela. Os resultados encontram-se na Tabela 2.
 
+Tabela 2: Taxa de transferência e Atraso vs Janela de 10 datagramas
 ![Tabela 2](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Tabela2.png)
 
 **Exercício de aquecimento B [40%]**: Implemente um esquema AIMD simples, semelhante à fase de prevenção de congestionamento do TCP. Quão bem isso funciona? Quais constantes você escolheu?
 
 Foi implementado um esquema AIMD (_Additive-Increase Multiplicative-Decrease_) simples, usando duas constantes: ALPHA e BETA. Elas representam, respectivamente, o aumento da janela quando o RTT está abaixo de um limite pré-estabelecido e o seu decréscimo, quando excede a esse limite. Para isso, foi modificado o arquivo _controller.cc_, especificamente o método _ack_received_, a fim de se realizar os testes em torno do RTT. A partir desse momento, o tamanho da janela foi variado conforme as situações envolvidas. Os seguintes parâmetros são utilizados no arquivo controler.cc são elencados na Tabela 3.
 
+Tabela 3: Parâmetros  de configuração iniciais do AIMD 
 ![Tabela 3](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Tabela3.png)
 
 A avaliação desse esquema se deu inicialmente apenas pela variação do tamanho da janela. Na situação padrão, sem o uso de qualquer esquema para controle de congestionamento, a melhor janela obtida foi de 10 datagramas. Esse valor foi usado inicialmente nos testes do AIMD. Em seguida, foram feitos testes com a janela variando de 1 a 9. Dessa forma, observou-se que a melhor janela para o esquema implementado foi de 5 datagramas, quando a potência atingiu o valor de 30,70. A variação dos valores da potência pode ser observada na Figura 3.
@@ -55,8 +55,9 @@ INSERIR FIGURA 5 AQUI!
 Nessa atividade, a estratégia adotada para obter uma melhor potência do que aquela obtida nos exercícios anteriores foi usar o tempo que o datagrama leva desde a sua origem (sender) até o destino (receiver), que foi chamado de DATAtt, que é calculado sempre que é recebido um ACK. Em seguida, é calculado o RTT e, com base no RTT mínimo, é possível estimar o DATAtt mínimo, que corresponde à metade do RTT mínimo.
 Esses cálculos são realizados sempre que um ACK é recebido. Em seguida, é estimado o valor do DATAtt do próximo datagrama a ser enviado, que será usado na comparação com o DATAtt mínimo estimado. Eles possuem uma relação entre si, cuja comparação serve para aumentar ou diminuir o tamanho da janela. Pode-se observar que a janela aumenta e diminui de maneira mais lenta, o que vai de encontro com o mecanismo slow start usado no TCP.
 
-Outro teste realizado é em relação ao tamanho da janela, que fica restrito ao intervalo [2,??]. Com isso, evita-se um congestionamento muito grande do canal de dados, bem como sua subutilização por conta de janelas muito pequenas. Os parâmetros utilizados no mecanismo e objeto de ajustes encontram-se na Tabela 4.
+Outro teste realizado é em relação ao tamanho da janela, que fica restrito ao intervalo [2,70]. Com isso, evita-se um congestionamento muito grande do canal de dados, bem como sua subutilização por conta de janelas muito pequenas. Os parâmetros utilizados no mecanismo e objeto de ajustes encontram-se na Tabela 4.
 
+Tabela 4: Parâmetros de configuração do mecanismo utilizado 
 ![Tabela 4](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Tabela4.png)
 
 O tamanho inicial da janela foi afixado em 2, tendo sido limitado ao intervalo [2, 70]. Após diversas repetições, foi constatado que o limite superior, 70, levou a um resultado melhor de potencia, conforme pode ser observado através da figura 5.
