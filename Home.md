@@ -79,10 +79,12 @@ A relação entre est_DATAtt e est_DATAtt_min também foi avaliada, sendo consta
 ![Figura 7](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Figura7.png)
 Figura 7: Potência vs Relação entre est_DATAtt e est_DATAtt_min
 
-Os valores de aumento e redução da janela também foram objeto de avaliação, a fim de se obter valores ótimos, conforme ilustram a Figura 8.
+Os valores de aumento e redução da janela também foram objeto de avaliação, a fim de se obter valores ótimos. A Figura 8 ilustra a relação da potência com o aumento progressivo no tamanho da janela. Constata-se que o melhor valor de potência (??) foi obtido quando a janela é aumentada progressivamente de 0,5.
 
 ![Figura 8](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Figura8.png)
 Figura 8: Potência vs Aumento progressivo do tamanho da janela
+
+No caso da redução do tamanho da janela em função da relação entre os valores de est_DATAtt e est_DATAtt_min, o melhor valor obtido foi 0,3, quando a potência atingiu seu valor máximo (??). Isso pode ser observado na Figura 9.
 
 INSERIR FIGURA 9 AQUI!
 
