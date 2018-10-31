@@ -87,7 +87,7 @@ Figura 8: Potência vs Aumento progressivo do tamanho da janela
 
 No caso da redução do tamanho da janela em função da relação entre os valores de est_DATAtt e est_DATAtt_min, o melhor valor obtido foi 0,4, quando a potência atingiu seu valor máximo (40,00). A evolução dos valores de potência obtidos pode ser observada na Figura 9.
 
-![Figura 9](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Figura8.png)
+![Figura 9](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Figura9.png)
 Figura 9: Potência vs Redução progressiva do tamanho da janela
 
 **Exercício D [0%]: escolha um nome legal para o seu esquema!**
