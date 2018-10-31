@@ -15,7 +15,7 @@ O repositório está divido em 3 partes distintas, uma para cada exercício prop
 
 O tamanho da janela foi variado de 5 a 100, com incrementos de 5 datagramas. Os resultados são apresentados na Tabela 1. Pode-se observar que o melhor score para a potência (taxa de transferência/atraso) foi obtido para uma janela 10 datagramas, conforme assinalado em negrito na Tabela 1.
 
-![](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Tabela1.png)
+![](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Tabela1.png | width=48)
 
 Os valores constantes da tabela foram plotados em no Figura 1 da taxa de transferência versus um atraso no sinal com percentil de 95%.
 
