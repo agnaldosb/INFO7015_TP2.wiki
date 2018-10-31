@@ -81,7 +81,10 @@ Figura 7: Potência vs Relação entre est_DATAtt e est_DATAtt_min
 
 Os valores de aumento e redução da janela também foram objeto de avaliação, a fim de se obter valores ótimos, conforme ilustram a Figura 8.
 
-INSERIR FIGURA 8 AQUI!
+![Figura 8](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Figura8.png)
+Figura 8: Potência vs Aumento progressivo do tamanho da janela
+
+INSERIR FIGURA 9 AQUI!
 
 **Exercício D [0%]**: escolha um nome legal para o seu esquema!
 
