@@ -18,7 +18,7 @@ Os valores constantes da tabela foram plotados em no Figura 1 da taxa de transfe
 
 INSERIR FIGURA 1 AQUI!
 
-INSERIR FIGURA 1 AQUI!
+INSERIR FIGURA 2 AQUI!
 
 Foram feitas 10 execuções com um mesmo tamanho de janela, quando foi utilizado o valor 10 datagramas, que foi a janela que apresentou o melhor score para a potência. Observa-se que os resultados obtidos foram praticamente idênticos, sendo que sempre inferiores ao obtido durante a execução dos testes variando-se o tamanho da janela. Os resultados encontram-se na Tabela 2.
 
@@ -30,6 +30,21 @@ Foi implementado um esquema AIMD (_Additive-Increase Multiplicative-Decrease_) s
 
 INSERIR TABELA 3 AQUI!
 
+A avaliação desse esquema se deu inicialmente apenas pela variação do tamanho da janela. Na situação padrão, sem o uso de qualquer esquema para controle de congestionamento, a melhor janela obtida foi de 10 datagramas. Esse valor foi usado inicialmente nos testes do AIMD. Em seguida, foram feitos testes com a janela variando de 1 a 9. Dessa forma, observou-se que a melhor janela para o esquema implementado foi de 5 datagramas, quando a potência atingiu o valor de 30,70. A variação dos valores da potência pode ser observada na Figura 3.
+
+INSERIR FIGURA 3 AQUI!
+
+Adicionalmente, como se pode verificar pela Figura 2, foram feitos testes com janelas variando de 10 em 10 até o limite de 70, tendo sido observado que os valores de potência obtidos não superaram o valor para a janela com 5 datagramas.
+
+Em seguida, foram feitos testes variando BETA para 0.75. O objetivo era verificar se reduzindo menos o tamanho da janela quando de uma situação de congestionamento, o AIMD ofereceria um resultado de potência melhor. Assim, conforme ilustra a Figura 3, o melhor tamanho de janela foi de 8 datagramas. Logo, melhor que na situação anterior. A potência teve uma sensível melhor, atingindo o valor de 31,29.
+
+INSERIR FIGURA 4 AQUI!
+
+Finalmente, foi variado o valor de ALPHA para 2, mantendo o BETA em 0.75. Os resultados podem ser observados na Figura 5. A melhor janela obtida foi de 10 datagramas, tendo a potência atingido um valor de 29,62.
+
+INSERIR FIGURA 5 AQUI!
+
 **Exercício C [50%]**: Tente diferentes abordagens e trabalhe para maximizar a potência (compare com os resultados dos demais colegas da sala e tente melhorar). Em seu relatório, explique sua abordagem, incluindo as decisões importantes que você teve que tomar e como você as fez. Inclua gráficos ilustrativos com os resultados.
+
 
 **Exercício D [0%]**: escolha um nome legal para o seu esquema!
