@@ -25,13 +25,13 @@ INSERIR FIGURA 2 AQUI!
 
 Foram feitas 10 execuções com um mesmo tamanho de janela, quando foi utilizado o valor 10 datagramas, que foi a janela que apresentou o melhor score para a potência. Observa-se que os resultados obtidos foram praticamente idênticos, sendo que sempre inferiores ao obtido durante a execução dos testes variando-se o tamanho da janela. Os resultados encontram-se na Tabela 2.
 
-INSERIR TABELA 2 AQUI!
+![Tabela 2](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Tabela2.png)
 
 **Exercício de aquecimento B [40%]**: Implemente um esquema AIMD simples, semelhante à fase de prevenção de congestionamento do TCP. Quão bem isso funciona? Quais constantes você escolheu?
 
 Foi implementado um esquema AIMD (_Additive-Increase Multiplicative-Decrease_) simples, usando duas constantes: ALPHA e BETA. Elas representam, respectivamente, o aumento da janela quando o RTT está abaixo de um limite pré-estabelecido e o seu decréscimo, quando excede a esse limite. Para isso, foi modificado o arquivo _controller.cc_, especificamente o método _ack_received_, a fim de se realizar os testes em torno do RTT. A partir desse momento, o tamanho da janela foi variado conforme as situações envolvidas. Os seguintes parâmetros são utilizados no arquivo controler.cc são elencados na Tabela 3.
 
-INSERIR TABELA 3 AQUI!
+![Tabela 3](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Tabela3.png)
 
 A avaliação desse esquema se deu inicialmente apenas pela variação do tamanho da janela. Na situação padrão, sem o uso de qualquer esquema para controle de congestionamento, a melhor janela obtida foi de 10 datagramas. Esse valor foi usado inicialmente nos testes do AIMD. Em seguida, foram feitos testes com a janela variando de 1 a 9. Dessa forma, observou-se que a melhor janela para o esquema implementado foi de 5 datagramas, quando a potência atingiu o valor de 30,70. A variação dos valores da potência pode ser observada na Figura 3.
 
@@ -54,7 +54,7 @@ Esses cálculos são realizados sempre que um ACK é recebido. Em seguida, é es
 
 Outro teste realizado é em relação ao tamanho da janela, que fica restrito ao intervalo [2,??]. Com isso, evita-se um congestionamento muito grande do canal de dados, bem como sua subutilização por conta de janelas muito pequenas. Os parâmetros utilizados no mecanismo e objeto de ajustes encontram-se na Tabela 4.
 
-INSERIR TABELA 4 AQUI!
+![Tabela 4](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Tabela4.png)
 
 O tamanho inicial da janela foi afixado em 2, tendo sido limitado ao intervalo [2, 70]. Após diversas repetições, foi constatado que o limite superior, 70, levou a um resultado melhor de potencia, conforme pode ser observado através da figura 5.
 
