@@ -74,9 +74,14 @@ O tamanho inicial da janela foi afixado em 2, tendo sido limitado ao intervalo [
 ![Figura 6](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Figura6.png)
 Figura 6: Potência vs Tamanho máximo da janela
 
-A relação entre est_DATAtt e est_DATAtt_min também foi avaliada, sendo constatado que uma relação limite de 1,5 entre ambas oferece o melhor resultado para impor uma redução ou aumento no tamanho da janela. Nesse caso, quando essa relação supera 1,5, a janela é reduzida de 0,3. Caso contrário, é aumentada de 0,5. Esses valores de aumento e redução também foram objeto de avaliação, a fim de se obter valores ótimos, conforme ilustram as Figuras 7 e 8.
+A relação entre est_DATAtt e est_DATAtt_min também foi avaliada, sendo constatado que uma relação limite de 1,5 entre ambas oferece o melhor resultado para impor uma redução ou aumento no tamanho da janela. Nesse caso, quando essa relação supera 1,5, a janela é reduzida de 0,3. Caso contrário, é aumentada de 0,5. Foram avaliados apenas 3 valores de relação entre as variáveis acima, conforme pode-se observar na Figura 7.
 
-INSERIR FIGURA 7 E 8 AQUI!
+![Figura 7](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Figura7.png)
+Figura 7: Potência vs Relação entre est_DATAtt e est_DATAtt_min
+
+Os valores de aumento e redução da janela também foram objeto de avaliação, a fim de se obter valores ótimos, conforme ilustram a Figura 8.
+
+INSERIR FIGURA 8 AQUI!
 
 **Exercício D [0%]**: escolha um nome legal para o seu esquema!
 
