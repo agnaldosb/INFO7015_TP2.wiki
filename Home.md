@@ -70,7 +70,7 @@ Outro teste realizado é em relação ao tamanho da janela, que fica restrito ao
 Tabela 4: Parâmetros de configuração do mecanismo utilizado 
 ![Tabela 4](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Tabela4.png)
 
-O tamanho inicial da janela foi afixado em 2, tendo sido limitado ao intervalo [2, 70]. Após diversas repetições, foi constatado que o limite superior, 70, levou a um resultado melhor de potência, ???, conforme pode ser observado através da Figura 6.
+O tamanho inicial da janela foi afixado em 2, tendo sido limitado ao intervalo [1, 73]. Após diversas repetições, foi constatado que o limite superior, 73, levou a um resultado melhor de potência, 37,98, conforme pode ser observado através da Figura 6.
 
 ![Figura 6](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Figura6.png)
 Figura 6: Potência vs Tamanho máximo da janela
