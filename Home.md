@@ -6,7 +6,7 @@ A seguir, são apresentadas as instruções para reprodução dos resultados, be
 
 ## Instruções de uso
 
-O repositório está divido em 3 partes distintas, uma para cada exercício proposto. Dentro do diretório "datagrump" de cada exercício encontra-se o arquivo _controller.cc_, que foi o único arquivo modificado durante os testes. 
+O repositório está divido em 3 partes distintas, uma para cada exercício proposto. Dentro do diretório "datagrump" da pasta Ex1 encontra-se todos os arquivos do experimento, especialmente o arquivo _controller.cc_, que foi o único arquivo modificado durante os testes. Nesse caso, o arquivo _controller.cc_ é relativo ao primeiro exercício. Nas pastas Ex2 e Ex3 estão apenas o arquivo _controller.cc_ correspondente ao exercício, sendo necessário apenas substituir aquele já instalado no Ex1.
 
 
 ## Respostas dos exercícios
