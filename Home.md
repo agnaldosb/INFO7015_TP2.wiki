@@ -89,7 +89,7 @@ No caso da redução do tamanho da janela em função da relação entre os valo
 ![Figura 9](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Figura9.png)
 Figura 9: Potência vs Redução do Tamanho da Janela
 
-Após realizados os testes em torno desse mecanismo, o melhor valor de potência obtido foi de 37,69, conforme já comentado anteriormente. O arquivo de log correspondente a esse resultado pode ser baixado aqui. Adicionalmente, o resultado da análise desse trace pode ser observada [aqui](http://cs344g.keithw.org/report/?DriveByWire-1541073241-eanaitha).
+Após realizados os testes em torno desse mecanismo, o melhor valor de potência obtido foi de 37,69, conforme já comentado anteriormente. O arquivo de log correspondente a esse resultado pode ser baixado [aqui](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Results/contest_uplink_log). Adicionalmente, o resultado da análise desse trace pode ser observada [aqui](http://cs344g.keithw.org/report/?DriveByWire-1541073241-eanaitha).
 
 **Exercício D [0%]: escolha um nome legal para o seu esquema!**
 
