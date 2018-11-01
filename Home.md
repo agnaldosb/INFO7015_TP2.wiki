@@ -31,14 +31,14 @@ A Figura 2 apresenta a potência resultante à medida que o tamanho da janela é
 Figura 2: Potência x Tamanho da janela
 
 
-Foram feitas 10 execuções com um mesmo tamanho de janela, 10 datagramas, que foi a janela que apresentou o melhor score para a potência. Observa-se que os resultados obtidos foram praticamente idênticos, sendo que sempre inferiores ao obtido durante a execução dos testes variando-se o tamanho da janela. Os resultados encontram-se na Tabela 2.
+Finalmente, para concluir esse exercício, foram feitas 10 repetições com um mesmo tamanho de janela, 10 datagramas, que foi a janela que apresentou o melhor score para a potência. Observa-se que os resultados obtidos foram praticamente idênticos, sendo que sempre inferiores ao obtido durante a execução dos testes variando-se o tamanho da janela e que ofereceu o melhor resultado para a pontência. Os resultados encontram-se na Tabela 2.
 
 Tabela 2: Taxa de transferência e Atraso vs Janela de 10 datagramas
 ![Tabela 2](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Tabela2.png)
 
 **Exercício de aquecimento B [40%]**: Implemente um esquema AIMD simples, semelhante à fase de prevenção de congestionamento do TCP. Quão bem isso funciona? Quais constantes você escolheu?
 
-Foi implementado um esquema AIMD (_Additive-Increase Multiplicative-Decrease_) simples, usando duas constantes: ALPHA e BETA. Elas representam, respectivamente, o aumento da janela quando o RTT está abaixo de um limite pré-estabelecido e o seu decréscimo, quando excede a esse limite. Para isso, foi modificado o arquivo _controller.cc_, especificamente o método _ack_received_, a fim de se realizar os testes em torno do RTT. A partir desse momento, o tamanho da janela foi variado conforme as situações envolvidas. Os seguintes parâmetros são utilizados no arquivo controler.cc são elencados na Tabela 3.
+Foi implementado um esquema AIMD (_Additive-Increase Multiplicative-Decrease_) simples, usando duas constantes: ALPHA e BETA. Elas representam, respectivamente, o aumento da janela quando o RTT está abaixo de um limite pré-estabelecido e o seu decréscimo, quando o rtt excede a esse limite. Para isso, foi modificado o arquivo _controller.cc_, especificamente o método _ack_received_, a fim de se realizar os testes em torno do rtt. A partir desse momento, o tamanho da janela foi variado conforme as situações envolvidas. Os parâmetros  utilizados no arquivo controler.cc e que foram objeto de ajustes estão elencados na Tabela 3.
 
 Tabela 3: Parâmetros  de configuração iniciais do AIMD 
 ![Tabela 3](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Tabela3.png)
@@ -48,7 +48,7 @@ A avaliação desse esquema se deu inicialmente apenas pela variação do tamanh
 ![Figura 3](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Figura3.png)
 Figura 3: Potência x Tamanho da janela
 
-Adicionalmente, como se pode verificar pela Figura 3, foram feitos testes com janelas variando de 10 em 10 até o limite de 70, tendo sido observado que os valores de potência obtidos não superaram o valor para a janela com 5 datagramas.
+Adicionalmente, como se pode verificar pela Figura 3, também foram feitos testes com janelas variando de 10 em 10 datagramas, até o limite de 70, tendo sido observado que os valores de potência obtidos não superaram o valor para a janela com 5 datagramas.
 
 Em seguida, foram feitos testes variando BETA para 0.75. O objetivo era verificar se reduzindo menos o tamanho da janela quando de uma situação de congestionamento, o AIMD ofereceria um resultado de potência melhor. Assim, conforme ilustra a Figura 4, o melhor tamanho de janela foi de 8 datagramas. Logo, melhor que na situação anterior. A potência teve uma sensível melhora, atingindo o valor de 31,29.
 
@@ -64,12 +64,12 @@ Figura 5: Potência vs Tamanho da Janela (ALPHA = 2 e BETA = 0.75)
 
 Nessa atividade, a estratégia adotada para obter uma melhor potência do que aquela obtida nos exercícios anteriores foi usar o tempo que o datagrama leva desde a sua origem (sender) até o destino (receiver), chamado de DATAtt. Em seguida, é calculado o RTT (_round trip time_) e, com base no RTT mínimo, é possível estimar o DATAtt mínimo, que corresponde à metade do RTT mínimo. Esses cálculos são realizados sempre que um ACK é recebido. O próximo passo é estimar o valor do DATAtt do próximo datagrama a ser enviado, que será usado na comparação com o DATAtt mínimo estimado. Eles possuem uma relação entre si, que é utilizada para aumentar ou diminuir o tamanho da janela. O tamanho da janela aumenta e diminui de maneira bem mais lenta que os mecanismos usuais, o que vai de encontro com o mecanismo slow start usado no TCP.
 
-Outro teste realizado é em relação ao tamanho da janela, que deve ficar restrito ao intervalo [1,73]. Com isso, evita-se um congestionamento muito grande do canal de dados, bem como sua subutilização por conta de janelas muito pequenas. Os parâmetros utilizados no mecanismo e objeto de ajustes encontram-se na Tabela 4.
+Outro teste realizado foi para avaliar limite superior do tamanho da janela, que deve ficar restrito ao intervalo [1,73]. Com isso, evita-se um congestionamento muito grande do canal de dados, bem como sua subutilização por conta de janelas muito pequenas. Os parâmetros utilizados no mecanismo e objeto de ajustes encontram-se na Tabela 4.
 
 Tabela 4: Parâmetros de configuração do mecanismo utilizado 
 ![Tabela 4](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Tabela4.png)
 
-O tamanho inicial da janela foi afixado em 1, ficando limitado ao intervalo [1,73]. Após diversas repetições, foi constatado que o limite superior, 73, levou a um resultado melhor de potência - 37,69, conforme pode ser observado através da Figura 6.
+O tamanho inicial da janela foi afixado em 1, limitado ao intervalo [1,73]. Após diversas repetições, foi constatado que o limite superior, 73, levou a um resultado melhor de potência - 37,69, conforme pode ser observado através da Figura 6.
 
 ![Figura 6](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Figura6.png)
 Figura 6: Potência vs Limite Superior do Tamanho da Janela
