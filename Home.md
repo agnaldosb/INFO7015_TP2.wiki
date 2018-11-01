@@ -25,7 +25,7 @@ Os valores constantes da tabela foram plotados em um gráfico, que se encontra n
 Figura 1: Taxa de Transferência vs Atraso de sinal com percentil de 95% para janelas de tamanho variado
 
 
-A Figura 2 apresenta a potência resultante à medida que o tamanho da janela é variado. Pode-se observar que a melhor potência foi obtida com uma janela de tamanho 10. 
+A Figura 2 apresenta a potência resultante à medida que o tamanho da janela é variado. Pode-se observar que a melhor potência foi obtida com uma janela de tamanho 10. A partir desse ponto, os valores de potência diminuem gradativamente, resultado do aumento da taxa de transferência, mas especialmente do atraso, que atinge valores bastante elevados.
 
 ![Figura 2](https://github.com/agnaldosb/INFO7015_TP2/blob/master/Figures/Figura2.png)
 Figura 2: Potência x Tamanho da janela
